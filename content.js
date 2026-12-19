@@ -1,0 +1,35 @@
+// Original study content aligned to the Netzwerk neu A1/A2 chapter syllabus.
+// v = vocab "German|English" (nouns with article), x = gap-fill [sentence, answer, options], tip = grammar note.
+const CH=[
+{id:'a1-1',l:'A1',n:1,t:'Guten Tag!',g:'Greetings, introductions, W-questions, verb endings, numbers 1–20, countries & languages',
+tip:'Regular verb endings: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en (ich wohne, du wohnst, er wohnt). In statements the verb is always in 2nd position. W-questions (Wie? Woher? Wo? Wer?) put the verb right after the question word.',
+v:['hallo|hello','guten Morgen|good morning','guten Tag|hello (good day)','tschüss|bye','auf Wiedersehen|goodbye','danke|thanks','bitte|please / you’re welcome','ja|yes','nein|no','wie geht’s?|how are you?','gut|good, well','der Name|name','die Nummer|number','die Sprache|language','das Land|country','Deutschland|Germany','Österreich|Austria','die Schweiz|Switzerland','heißen|to be called','kommen|to come','wohnen|to live','sprechen|to speak','eins|one','zwei|two','drei|three','vier|four','fünf|five','sechs|six','sieben|seven','acht|eight','neun|nine','zehn|ten'],
+x:[['Ich ___ Anna.','heiße',['heiße','heißt','heißen']],['Du ___ aus Spanien.','kommst',['komme','kommst','kommt']],['Er ___ in Berlin.','wohnt',['wohne','wohnst','wohnt']],['Wir ___ Deutsch.','sprechen',['spreche','sprecht','sprechen']],['___ heißt du?','Wie',['Wie','Wo','Wer']],['___ kommen Sie? – Aus Polen.','Woher',['Woher','Wohin','Wo']],['Ihr ___ in Wien.','wohnt',['wohnt','wohnen','wohne']],['___ wohnst du? – In Köln.','Wo',['Wo','Wie','Woher']]]},
+{id:'a1-2',l:'A1',n:2,t:'Freunde, Kollegen und ich',g:'Hobbies, weekdays, jobs, numbers 20+, yes/no questions, der/die/das, plural, haben & sein',
+tip:'Every noun has a gender: der (m), die (f), das (n). Learn the article WITH the noun. Plurals vary (-e, -en, -n, -er, -s, sometimes an umlaut), and the plural article is always “die”. Yes/no questions start with the verb: Spielst du Tennis? Irregular: ich habe, du hast, er hat; ich bin, du bist, er ist, wir sind.',
+v:['das Hobby|hobby','schwimmen|to swim','lesen|to read','tanzen|to dance','kochen|to cook','spielen|to play','der Montag|Monday','der Dienstag|Tuesday','der Mittwoch|Wednesday','der Donnerstag|Thursday','der Freitag|Friday','der Samstag|Saturday','der Sonntag|Sunday','der Beruf|job, profession','der Lehrer|teacher (male)','die Ärztin|doctor (female)','arbeiten|to work','das Büro|office','der Freund|friend (male)','die Freundin|friend (female)','der Kollege|colleague (male)','haben|to have','sein|to be','zwanzig|twenty','dreißig|thirty'],
+x:[['Ich ___ ein Auto.','habe',['habe','hast','bin']],['Sie ist Lehrerin. Sie ___ in einer Schule.','arbeitet',['arbeitet','arbeite','arbeiten']],['Du ___ gern Bücher.','liest',['liest','lest','lese']],['___ du Tennis?','Spielst',['Spielst','Spielt','Spiele']],['___ Buch ist neu.','Das',['Der','Die','Das']],['Wir ___ Kollegen.','sind',['sind','seid','haben']],['Er ___ Hunger.','hat',['hat','hast','ist']]]},
+{id:'a1-3',l:'A1',n:3,t:'In Hamburg',g:'Places & buildings, transport, directions, seasons & months'},
+{id:'a1-4',l:'A1',n:4,t:'Guten Appetit!',g:'Food & drink, shopping, accusative, mögen/möchten, sentence position'},
+{id:'a1-5',l:'A1',n:5,t:'Alltag und Familie',g:'Time of day, family, am/um/von…bis, possessives, müssen/können/wollen'},
+{id:'a1-6',l:'A1',n:6,t:'Zeit mit Freunden',g:'Dates & ordinals, invitations, ordering food, separable verbs'},
+{id:'a1-7',l:'A1',n:7,t:'Arbeitsalltag',g:'Office life, und/oder/aber, dative articles, mit + dative, location prepositions'},
+{id:'a1-8',l:'A1',n:8,t:'Fit und gesund',g:'Body & health, imperative (du/ihr/Sie), sollen/müssen/dürfen'},
+{id:'a1-9',l:'A1',n:9,t:'Meine Wohnung',g:'Housing ads, furniture, colours, describing a flat, location'},
+{id:'a1-10',l:'A1',n:10,t:'Studium und Beruf',g:'Jobs, studies, Perfekt with haben/sein, Partizip II'},
+{id:'a1-11',l:'A1',n:11,t:'Die Jacke gefällt mir!',g:'Clothes, welcher/dieser, dative pronouns & verbs, Perfekt (separable)'},
+{id:'a1-12',l:'A1',n:12,t:'Ab in den Urlaub!',g:'Travel, weather, man, denn, Wer/Wen/Wem, time prepositions'},
+{id:'a2-1',l:'A2',n:1,t:'Und was machst du?',g:'Leisure, restaurant, genitive (Name + s), Perfekt review, subordinate clauses'},
+{id:'a2-2',l:'A2',n:2,t:'Nach der Schulzeit',g:'School, Präteritum of modal verbs, dative possessives'},
+{id:'a2-3',l:'A2',n:3,t:'Immer online?',g:'Pros & cons, comparisons, opinions, talking about films'},
+{id:'a2-4',l:'A2',n:4,t:'Große und kleine Gefühle',g:'Feelings, congratulations, wenn-clauses, reflexive verbs'},
+{id:'a2-5',l:'A2',n:5,t:'Leben in der Stadt',g:'Job interviews, city, adjectives after definite article, könnte'},
+{id:'a2-6',l:'A2',n:6,t:'Arbeitswelten',g:'Work, train travel, adjectives after indefinite article, werden'},
+{id:'a2-7',l:'A2',n:7,t:'Ganz schön mobil',g:'Transport, indirect questions, location prepositions'},
+{id:'a2-8',l:'A2',n:8,t:'Gelernt ist gelernt!',g:'Learning, advice with sollte, Was für ein(e)?'},
+{id:'a2-9',l:'A2',n:9,t:'Sportlich, sportlich',g:'Sports, deshalb/trotzdem, verbs with dative & accusative'},
+{id:'a2-10',l:'A2',n:10,t:'Zusammen leben',g:'Neighbours, two-way prepositions, position/direction verbs, als/wenn'},
+{id:'a2-11',l:'A2',n:11,t:'Wie die Zeit vergeht!',g:'Time, wishes, Konjunktiv II, verbs with prepositions'},
+{id:'a2-12',l:'A2',n:12,t:'Gute Unterhaltung!',g:'Music & art, indefinite pronouns, relative clauses'}
+];
+CH.forEach(c=>{c.v=c.v||[];c.x=c.x||[];c.tip=c.tip||''});
